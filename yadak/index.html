@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fa" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>یدک ماشین</title>
+    <link href="./style.css" rel="stylesheet" />
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body class="bg-gray-100 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed top-0 w-full z-50">
+      <div
+        class="container mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <h1 class="text-2xl font-bold text-red-600">Car tow truck</h1>
+        <nav>
+          <ul class="flex space-x-6 rtl:space-x-reverse">
+            <li class="relative group">
+              <a href="index.html" class="hover:text-red-500 transition"
+                >صفحه اصلی</a
+              >
+            </li>
+            <li class="relative group">
+              <a href="#" class="hover:text-red-500 transition">محصولات</a>
+              <!-- Submenu -->
+              <ul
+                class="absolute hidden group-hover:block bg-white shadow-md mt-2 w-40 rounded-lg"
+              >
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >موتور</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >گیربکس</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="block px-4 py-2 hover:bg-gray-100"
+                    >لوازم مصرفی</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-red-500 transition"
+                >تماس با ما</a
+              >
+            </li>
+            <li>
+              <a href="login.html" class="hover:text-red-500 transition"
+                >ورود / ثبت‌نام</a
+              >
+            </li>
+            <li>
+              <a href="order.html" class="hover:text-red-500 transition"
+                >ثبت سفارش</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section
+      class="relative h-[80vh] bg-cover bg-center flex items-center justify-center mt-20"
+      style="background-image: url('./img/11332225\ \(1\).jpg')"
+    >
+      <div class="bg-black bg-opacity-50 text-white p-10 rounded-lg">
+        <h2 class="text-4xl font-bold mb-4 animate-bounce">
+          بهترین لوازم یدکی خودرو
+        </h2>
+        <p class="mb-6 text-lg">خرید مطمئن و با کیفیت</p>
+        <a
+          href="products.html"
+          class="bg-red-600 px-6 py-3 rounded-lg hover:bg-red-700 transition shadow-lg"
+          >مشاهده محصولات</a
+        >
+      </div>
+    </section>
+
+    <!-- Swiper Slider -->
+    <section class="container mx-auto py-16 ">
+      <h3
+        class="text-2xl font-bold text-center mb-8 hover:text-red-500 transition-colors duration-300"
+      >
+        محصولات ویژه
+      </h3>
+      <div class="swiper mySwiper ">
+        <div class="swiper-wrapper ">
+          <!-- Slide 1 -->
+          <div
+            class="swiper-slide grid  grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 "
+          >
+            <!-- کارت محصول -->
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300 "
+            >
+              <img
+                src="./img/y04.jfif"
+                alt="محصول 1"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">لوازم موتور</h4>
+              <p class="text-sm flex justify-center text-gray-600">مخصوص خودروهای ایرانی</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">250,000 تومان</p>
+              <!-- ستاره‌ها -->
+              <div class="flex text-yellow-400 flex justify-center mt-2">★★★★☆</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y02.jfif"
+                alt="محصول 2"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">گیربکس</h4>
+              <p class="text-sm flex justify-center text-gray-600">کیفیت اورجینال</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">1,200,000 تومان</p>
+              <div class="flex text-yellow-400  justify-center mt-2">★★★★★</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y05.jfif"
+                alt="محصول 3"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">روغن موتور</h4>
+              <p class="text-sm flex justify-center text-gray-600">اصل و تضمینی</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">180,000 تومان</p>
+              <div class="flex justify-center text-yellow-400 mt-2">★★★★☆</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y06.jpg"
+                alt="محصول 4"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">لنت ترمز</h4>
+              <p class="text-sm flex justify-center text-gray-600">مناسب خودروهای داخلی</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">350,000 تومان</p>
+              <div class="flex justify-center text-yellow-400 mt-2">★★★☆☆</div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="swiper-slide grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          >
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y07.JPG"
+                alt="محصول 5"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">کمک فنر</h4>
+              <p class="text-sm flex justify-center text-gray-600">دوام بالا</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">500,000 تومان</p>
+              <div class="flex justify-center text-yellow-400 mt-2">★★★★★</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y08.webp"
+                alt="محصول 6"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">چراغ جلو</h4>
+              <p class="text-sm flex justify-center text-gray-600">نور قوی و استاندارد</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">600,000 تومان</p>
+              <div class=" flex justify-center text-yellow-400 mt-2">★★★★☆</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y010.jfif"
+                alt="محصول 7"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">فیلتر هوا</h4>
+              <p class="text-sm flex justify-center text-gray-600">کیفیت عالی</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">70,000 تومان</p>
+              <div class="flex justify-center text-yellow-400 mt-2">★★★☆☆</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y011.jfif"
+                alt="محصول 8"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">رادیاتور</h4>
+              <p class="text-sm flex justify-center text-gray-600">مناسب خودروهای خارجی</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">1,800,000 تومان</p>
+              <div class="flex justify-center text-yellow-400 mt-2">★★★★★</div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div
+            class="swiper-slide grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          >
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y012.jfif"
+                alt="محصول 5"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">چراغ عقب </h4>
+              <p class="text-sm flex justify-center text-gray-600">دوام بالا</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">500,000 تومان</p>
+              <div class=" flex justify-center text-yellow-400 mt-2">★★★★★</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y013.png"
+                alt="محصول 6"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">روغن ترمز </h4>
+              <p class="text-sm flex justify-center text-gray-600">نور قوی و استاندارد</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">600,000 تومان</p>
+              <div class="flex justify-center text-yellow-400 mt-2">★★★★☆</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y0014.png"
+                alt="محصول 7"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">ضد یخ </h4>
+              <p class="text-sm flex justify-center text-gray-600">کیفیت عالی</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">70,000 تومان</p>
+              <div class=" flex justify-center text-yellow-400 mt-2">★★★☆☆</div>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-md p-4 hover:scale-105 transition transform duration-300"
+            >
+              <img
+                src="./img/y011.jfif"
+                alt="محصول 8"
+                class="rounded-md mb-4 w-full h-40 object-cover"
+              />
+              <h4 class="font-bold flex justify-center text-lg">رادیاتور</h4>
+              <p class="text-sm flex justify-center text-gray-600">مناسب خودروهای خارجی</p>
+              <p class="text-red-600 flex justify-center font-bold mt-2">1,800,000 تومان</p>
+              <div class=" flex justify-center text-yellow-400 mt-2">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <!-- Pagination + Navigation -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      const swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1, // هر اسلاید خودش شامل ۴ کارت هست
+        spaceBetween: 30,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+
+
+
+
+   <!-- سکشن ترندها -->
+<section class="py-12 bg-gradient-to-b from-black via-gray-900 to-black">
+  <h2 class="text-center text-4xl font-bold text-pink-400 mb-10">ترندها</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
+    
+    <!-- Product Card -->
+    <div class="bg-gray-800 rounded-2xl shadow-lg p-4 text-center transform transition duration-500 hover:rotate-3 hover:scale-105 hover:shadow-pink-500/50">
+      <img src="https://via.placeholder.com/200" alt="product1" 
+           class="mx-auto rounded-xl transition duration-500 hover:scale-110 hover:-rotate-6">
+      <h3 class="mt-4 text-xl font-semibold text-white">محصول شماره ۱</h3>
+      <p class="text-pink-300 text-lg mt-2">500,000 تومان</p>
+      
+      <!-- Stars -->
+      <div class="flex justify-center mt-2 text-yellow-400">
+        ★★★★☆
+      </div>
+      
+      <!-- Counter + Button -->
+      <div class="mt-4 flex items-center justify-center gap-2">
+        <button onclick="decrease(this)" class="bg-pink-500 text-white px-3 py-1 rounded-lg hover:bg-pink-600">-</button>
+        <span class="text-white font-bold px-3">1</span>
+        <button onclick="increase(this)" class="bg-pink-500 text-white px-3 py-1 rounded-lg hover:bg-pink-600">+</button>
+      </div>
+      
+      <button class="mt-4 w-full bg-gradient-to-r from-pink-500 to-purple-500 text-white py-2 rounded-xl shadow-lg hover:scale-105 transition">سفارش</button>
+    </div>
+
+    <!-- می‌تونی ۳ کارت دیگه هم مثل همین بسازی -->
+
+  </div>
+</section>
+
+<!-- سکشن محصولات جدید -->
+<section class="py-12 bg-gradient-to-b from-black via-gray-800 to-black">
+  <h2 class="text-center text-4xl font-bold text-cyan-400 mb-10">محصولات جدید</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
+    
+    <!-- Product Card -->
+    <div class="bg-gray-800 rounded-2xl shadow-lg p-4 text-center transform transition duration-500 hover:-rotate-3 hover:scale-105 hover:shadow-cyan-500/50">
+      <img src="https://via.placeholder.com/200" alt="product2" 
+           class="mx-auto rounded-xl transition duration-500 hover:scale-110 hover:rotate-6">
+      <h3 class="mt-4 text-xl font-semibold text-white">محصول شماره ۲</h3>
+      <p class="text-cyan-300 text-lg mt-2">750,000 تومان</p>
+      
+      <!-- Stars -->
+      <div class="flex justify-center mt-2 text-yellow-400">
+        ★★★★★
+      </div>
+      
+      <!-- Counter + Button -->
+      <div class="mt-4 flex items-center justify-center gap-2">
+        <button onclick="decrease(this)" class="bg-cyan-500 text-white px-3 py-1 rounded-lg hover:bg-cyan-600">-</button>
+        <span class="text-white font-bold px-3">1</span>
+        <button onclick="increase(this)" class="bg-cyan-500 text-white px-3 py-1 rounded-lg hover:bg-cyan-600">+</button>
+      </div>
+      
+      <button class="mt-4 w-full bg-gradient-to-r from-cyan-500 to-blue-500 text-white py-2 rounded-xl shadow-lg hover:scale-105 transition">سفارش</button>
+    </div>
+
+    <!-- می‌تونی ۳ کارت دیگه هم مثل همین بسازی -->
+
+  </div>
+</section>
+
+
+   <script>
+function increase(el) {
+  let span = el.previousElementSibling;
+  span.innerText = parseInt(span.innerText) + 1;
+}
+function decrease(el) {
+  let span = el.nextElementSibling;
+  let current = parseInt(span.innerText);
+  if (current > 1) span.innerText = current - 1;
+}
+</script>
+
+
+    <script src="./script.js"></script>
+  </body>
+</html>
